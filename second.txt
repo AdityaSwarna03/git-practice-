@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Line from brach A
+=======
+Line from branch B
+>>>>>>> change-b
